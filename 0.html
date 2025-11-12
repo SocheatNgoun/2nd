@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Your Company — Professional Business Website</title>
+    <meta name="description" content="Professional services for businesses. Clean, responsive business landing page template." />
+    <style>
+        :root{
+            --bg:#f7f9fb; --card:#ffffff; --accent:#0b6cf3; --muted:#6b7280; --glass: rgba(255,255,255,0.6);
+            --radius:12px; --maxw:1100px;
+        }
+        *{box-sizing:border-box}
+        html,body{height:100%}
+        body{
+            margin:0; font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+            background:linear-gradient(180deg,#f5f8fb, #eef3fb); color:#0f1724;
+            -webkit-font-smoothing:antialiased; -moz-osx-font-smoothing:grayscale;
+            line-height:1.45;
+        }
+        .container{max-width:var(--maxw); margin:0 auto; padding:24px;}
+        header{
+            display:flex; align-items:center; justify-content:space-between; gap:12px;
+            padding:18px 0;
+        }
+        .brand{display:flex; align-items:center; gap:12px; text-decoration:none; color:inherit;}
+        .logo{
+            width:44px; height:44px; display:inline-grid; place-items:center;
+            background:var(--card); border-radius:10px; box-shadow:0 4px 14px rgba(12,23,50,0.06);
+        }
+        nav{display:flex; gap:18px; align-items:center;}
+        nav a{color:var(--muted); text-decoration:none; font-weight:600; padding:8px 10px; border-radius:8px;}
+        nav a:hover{color:var(--accent); background:rgba(11,108,243,0.05)}
+        .cta{background:var(--accent); color:#fff; padding:9px 14px; border-radius:10px; text-decoration:none; font-weight:700}
+        /* Mobile */
+        .menu-btn{display:none; background:none; border:0; padding:8px; cursor:pointer}
+        .hero{
+            display:grid; grid-template-columns:1fr 420px; gap:28px; align-items:center;
+            padding:40px 0;
+        }
+        .hero .lead{font-size:28px; font-weight:800; margin:0 0 12px}
+        .hero p{margin:0 0 18px; color:var(--muted)}
+        .card{background:var(--card); border-radius:var(--radius); padding:20px; box-shadow: 0 6px 24px rgba(14,30,80,0.06)}
+        .services{display:grid; grid-template-columns:repeat(3,1fr); gap:16px; margin:28px 0}
+        .service{padding:18px; border-radius:12px; background:linear-gradient(180deg, rgba(11,108,243,0.03), transparent)}
+        .service h4{margin:0 0 10px}
+        .about{display:flex; gap:16px; align-items:center; margin:28px 0}
+        .stats{display:flex; gap:12px; margin-top:12px}
+        .stat{background:var(--card); padding:14px; border-radius:10px; flex:1; text-align:center}
+        .testimonials{display:grid; gap:12px; margin:24px 0}
+        .testimonial{padding:14px; border-left:4px solid rgba(11,108,243,0.12); background:var(--glass); border-radius:10px}
+        form{display:grid; gap:12px}
+        input, textarea{padding:12px; border-radius:10px; border:1px solid #e6eefc; background:white; font-size:14px}
+        input:focus, textarea:focus{outline:2px solid rgba(11,108,243,0.12)}
+        .grid-2{display:grid; grid-template-columns:1fr 1fr; gap:12px}
+        footer{padding:28px 0; color:var(--muted); font-size:14px; display:flex; justify-content:space-between; align-items:center}
+        @media (max-width:980px){
+            .hero{grid-template-columns:1fr; }
+            .services{grid-template-columns:repeat(2,1fr)}
+            .menu-btn{display:inline-block}
+            nav{display:none}
+            nav.open{display:flex; position:absolute; right:24px; top:68px; background:var(--card); padding:12px; border-radius:12px; box-shadow:0 8px 30px rgba(12,23,50,0.08); flex-direction:column}
+        }
+        @media (max-width:640px){
+            .services{grid-template-columns:1fr}
+            .grid-2{grid-template-columns:1fr}
+            .container{padding:16px}
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <a class="brand" href="#">
+                <span class="logo" aria-hidden="true">
+                    <!-- simple svg monogram -->
+                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect x="2.5" y="2.5" width="19" height="19" rx="4.5" stroke="#0B6CF3" stroke-width="1.6" fill="white"/>
+                        <path d="M7 15V9l6 6V9" stroke="#0B6CF3" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </span>
+                <span style="font-weight:800">Your Company</span>
+            </a>
+
+            <nav id="mainNav" aria-label="Main navigation">
+                <a href="#services">Services</a>
+                <a href="#about">About</a>
+                <a href="#testimonials">Testimonials</a>
+                <a href="#contact" class="cta">Contact Us</a>
+            </nav>
+
+            <button class="menu-btn" id="menuBtn" aria-label="Toggle menu">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M4 7h16M4 12h16M4 17h16" stroke="#0f1724" stroke-width="1.6" stroke-linecap="round"/></svg>
+            </button>
+        </header>
+
+        <main>
+            <section class="hero">
+                <div>
+                    <h1 class="lead">Digital solutions that grow your business</h1>
+                    <p>We design and build modern websites, web apps and brand experiences for growing teams. Focused on conversion, performance and long-term support.</p>
+                    <div style="display:flex; gap:12px; align-items:center">
+                        <a class="cta" href="#contact">Get a Proposal</a>
+                        <a href="#services" style="padding:9px 12px; border-radius:10px; text-decoration:none; color:var(--muted); background:transparent; border:1px solid rgba(12,23,50,0.04)">Our Services</a>
+                    </div>
+
+                    <div class="card" style="margin-top:18px; display:flex; gap:12px; align-items:center">
+                        <div style="width:56px; height:56px; border-radius:10px; background:linear-gradient(135deg,var(--accent), #2aa0ff); display:grid; place-items:center; color:white; font-weight:800">B</div>
+                        <div>
+                            <div style="font-weight:700">Reliable partnerships</div>
+                            <div style="color:var(--muted); font-size:14px">Dedicated teams, clear process and measurable outcomes.</div>
+                        </div>
+                    </div>
+                </div>
+
+                <aside class="card" aria-labelledby="estimateHeading">
+                    <h3 id="estimateHeading" style="margin:0 0 12px">Free project estimate</h3>
+                    <form id="leadForm" novalidate>
+                        <div class="grid-2">
+                            <input type="text" id="name" name="name" placeholder="Your name" required />
+                            <input type="email" id="email" name="email" placeholder="Email address" required />
+                        </div>
+                        <input type="text" id="company" name="company" placeholder="Company (optional)" />
+                        <textarea id="message" name="message" rows="4" placeholder="Brief project description..." required></textarea>
+                        <div style="display:flex; gap:8px; align-items:center; justify-content:space-between">
+                            <button class="cta" type="submit">Request Estimate</button>
+                            <small style="color:var(--muted)">We reply within 1 business day</small>
+                        </div>
+                        <div id="formMsg" role="status" style="color:green; font-size:13px; margin-top:8px; display:none"></div>
+                    </form>
+                </aside>
+            </section>
+
+            <section id="services" aria-label="Services">
+                <h2 style="margin:8px 0 12px">Services</h2>
+                <div class="services">
+                    <div class="service card">
+                        <h4>Web Design & UX</h4>
+                        <p style="color:var(--muted); margin:6px 0 0">Human-centered design focused on clarity and conversion.</p>
+                    </div>
+                    <div class="service card">
+                        <h4>Web Development</h4>
+                        <p style="color:var(--muted); margin:6px 0 0">Fast, accessible and maintainable websites and apps.</p>
+                    </div>
+                    <div class="service card">
+                        <h4>Brand & Strategy</h4>
+                        <p style="color:var(--muted); margin:6px 0 0">Positioning, messaging and visual systems that scale.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="about" class="about">
+                <div style="flex:1">
+                    <h3 style="margin:0 0 8px">About Your Company</h3>
+                    <p style="margin:0 0 8px; color:var(--muted)">We partner with growing businesses to craft digital products that deliver measurable growth. Our team blends design, engineering and strategy for end-to-end solutions.</p>
+                    <div class="stats">
+                        <div class="stat"><div style="font-weight:800; font-size:18px">120+</div><div style="color:var(--muted)">Projects</div></div>
+                        <div class="stat"><div style="font-weight:800; font-size:18px">10y</div><div style="color:var(--muted)">Avg. team experience</div></div>
+                        <div class="stat"><div style="font-weight:800; font-size:18px">98%</div><div style="color:var(--muted)">Client satisfaction</div></div>
+                    </div>
+                </div>
+                <div style="width:320px" class="card">
+                    <h4 style="margin:0 0 8px">Why work with us?</h4>
+                    <ul style="margin:0; padding-left:18px; color:var(--muted)">
+                        <li>Transparent process</li>
+                        <li>Focus on outcomes</li>
+                        <li>Long-term collaboration</li>
+                    </ul>
+                </div>
+            </section>
+
+            <section id="testimonials" aria-label="Testimonials">
+                <h3 style="margin:8px 0">Testimonials</h3>
+                <div class="testimonials">
+                    <div class="testimonial card">
+                        <strong>Jane D., CEO</strong>
+                        <p style="margin:6px 0 0; color:var(--muted)">"Their team delivered beyond expectations — fast, communicative and strategic."</p>
+                    </div>
+                    <div class="testimonial card">
+                        <strong>Mark T., Product Lead</strong>
+                        <p style="margin:6px 0 0; color:var(--muted)">"We launched on schedule and saw immediate traction. Highly recommended."</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="contact" style="margin-top:18px">
+                <h3 style="margin:8px 0">Get in touch</h3>
+                <div class="card" style="display:grid; gap:12px">
+                    <form id="contactForm" novalidate>
+                        <div class="grid-2">
+                            <input type="text" id="cname" name="cname" placeholder="Full name" required />
+                            <input type="email" id="cemail" name="cemail" placeholder="Email" required />
+                        </div>
+                        <input type="text" id="ccompany" name="ccompany" placeholder="Company (optional)" />
+                        <textarea id="cmessage" name="cmessage" rows="5" placeholder="How can we help?" required></textarea>
+                        <div style="display:flex; gap:8px; align-items:center; justify-content:space-between">
+                            <button class="cta" type="submit">Send Message</button>
+                            <small style="color:var(--muted)">Or email us at hello@yourcompany.example</small>
+                        </div>
+                        <div id="contactMsg" role="status" style="color:green; font-size:13px; margin-top:8px; display:none"></div>
+                    </form>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <div>© <strong>Your Company</strong> — Built for growth.</div>
+            <div style="display:flex; gap:12px; align-items:center">
+                <a href="#" style="color:var(--muted); text-decoration:none">Privacy</a>
+                <a href="#" style="color:var(--muted); text-decoration:none">Terms</a>
+            </div>
+        </footer>
+    </div>
+
+    <script>
+        // Simple interactivity: mobile nav toggle
+        const menuBtn = document.getElementById('menuBtn');
+        const nav = document.getElementById('mainNav');
+        menuBtn.addEventListener('click', () => {
+            nav.classList.toggle('open');
+        });
+
+        // Basic client-side form handling (no real submission)
+        function handleForm(formId, msgId) {
+            const form = document.getElementById(formId);
+            const msg = document.getElementById(msgId);
+            form.addEventListener('submit', (e) => {
+                e.preventDefault();
+                // simple validation
+                const required = form.querySelectorAll('[required]');
+                for (const el of required) {
+                    if (!el.value.trim()) {
+                        el.focus();
+                        msg.style.color = 'crimson';
+                        msg.textContent = 'Please fill the required fields.';
+                        msg.style.display = 'block';
+                        return;
+                    }
+                }
+                // simulate success
+                msg.style.color = 'green';
+                msg.textContent = 'Thanks — we received your message. We will contact you shortly.';
+                msg.style.display = 'block';
+                form.reset();
+                setTimeout(()=> msg.style.display = 'none', 6000);
+            });
+        }
+        handleForm('leadForm','formMsg');
+        handleForm('contactForm','contactMsg');
+
+        // Smooth scrolling for internal links
+        document.querySelectorAll('a[href^="#"]').forEach(a=>{
+            a.addEventListener('click', (e)=>{
+                const target = document.querySelector(a.getAttribute('href'));
+                if(target){
+                    e.preventDefault();
+                    target.scrollIntoView({behavior:'smooth', block:'start'});
+                    // close mobile nav if open
+                    nav.classList.remove('open');
+                }
+            });
+        });
+    </script>
+</body>
+</html></section></aside></div></button></nav></svg>
